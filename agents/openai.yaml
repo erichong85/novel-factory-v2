@@ -1,0 +1,3 @@
+display_name: Novel Factory v2
+short_description: Configurable Chinese web-novel production workflow with QC, reader review, and platform guardrails.
+default_prompt: Use novel-factory-v2 to run the requested web-novel phase, create/update the relevant artifact, apply chapter-length and quality guardrails, and end with the next concrete step.
